@@ -1,0 +1,113 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run SK Texture Fixer (Help)",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--help"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Run SK Texture Fixer (Dry Run)",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--dry-run",
+				"--verbose"
+			],
+			"group": "test",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Run SK Texture Fixer (Process Current Dir)",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--verbose"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Undo SK Texture Changes (Dry Run)",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--undo",
+				"--dry-run",
+				"--verbose"
+			],
+			"group": "test",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Undo SK Texture Changes",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--undo",
+				"--verbose"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Undo SK Texture Changes (Keep Backups)",
+			"type": "shell",
+			"command": "C:/Users/jlbom/AppData/Local/Programs/Python/Python313/python.exe",
+			"args": [
+				"texture_processor.py",
+				"--undo",
+				"--keep-backup",
+				"--verbose"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		}
+	]
+}
